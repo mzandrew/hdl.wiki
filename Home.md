@@ -1,1 +1,1 @@
-Welcome to the hdl wiki!
+[See here for info on hardware and setting up a development environment for althea](https://github.com/mzandrew/hdl/wiki/althea).
