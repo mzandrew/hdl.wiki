@@ -1,10 +1,10 @@
-#install rpi os (legacy 32bit)
+install rpi os (legacy 32bit)
 
 `sudo raspi-config` # enable i2c and ssh
 
 `sudo apt install -y vim-gtk3 libsdl2-ttf-dev`
 
-#`pip3 install zmq adafruit-blinka`
+`pip3 install zmq adafruit-blinka` # no longer needed / obsolete?
 
 `mkdir ~/build`
 
@@ -18,7 +18,7 @@
 
 `cd ~/build/hdl/python; make`
 
-#add aliases to ~/.bashrc:
+add aliases to ~/.bashrc:
 
 `alias fpga=""`
 `alias fpga12=""`
@@ -27,9 +27,9 @@
 
 `. ~/.bashrc`
 
-# from build machine, rsync bit/bin files to ~/build/hdl/ise-projects/...
+from build machine, rsync bit/bin files to ~/build/hdl/ise-projects/...
 
-#`fpga12; gui12` # for 12 channel version
+`fpga12; gui12` # for 12 channel version
 
 `fpga; gui` # full 48 channel version
 
